@@ -1,0 +1,44 @@
+# Credentials — NEVER commit these
+.env
+firebase_credentials.json
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+env/
+venv/
+*.egg-info/
+dist/
+build/
+
+# ML Models (too large for GitHub — use releases or Drive)
+ml/models/*.keras
+ml/models/*.h5
+ml/models/*.tflite
+ml/models/*.onnx
+ml/models/*.engine
+
+# Dataset (too large)
+dataset/
+ml/dataset/images/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
